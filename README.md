@@ -73,29 +73,7 @@ This extracts actual next-token log-probabilities rather than relying on behavio
 | Majority Override Rate — disambig context (Exp 2) | TBD |
 | Majority Override Rate — neutral context (Exp 2) | TBD |
 
-## Interpretation
 
-A high majority override rate supports the hypothesis that high-PMI bigrams are stored as **near-atomic compound representations** in superposition, rather than composed online from independent token representations. If "washing" activates a direction in the residual stream that already encodes "machine" as the continuation, then context arriving via attention has to *override* an existing commitment rather than simply *completing* an open slot.
-
-This has implications for:
-- **Mechanistic interpretability**: compound concepts may correspond to single SAE features rather than compositions of atomic features
-- **Superposition theory**: the effective dictionary size is larger than individual tokens — multi-token concepts consume superposition capacity
-- **Practical failure modes**: LLMs may systematically underperform on minority completions of high-PMI prefixes, a form of implicit "lexical entrenchment"
-
-## Next Steps
-
-- [ ] Run on open-weight models (Qwen2.5, Llama 3) with logprob extraction
-- [ ] Layer-by-layer analysis: at which layer does the majority commitment emerge?
-- [ ] Probe for linear directions corresponding to compound vs. compositional representations
-- [ ] Scale to larger PMI-ranked bigram sets from corpus statistics (Google N-grams, Wikipedia)
-- [ ] Test whether SAE features for compound concepts exist (using published SAE weights)
-
-## Related Work
-
-- [Toy Models of Superposition](https://transformer-circuits.pub/2022/toy_model/index.html) — Elhage et al., 2022
-- [Scaling Monosemanticity](https://transformer-circuits.pub/2024/scaling-monosemanticity/) — Anthropic, 2024
-- [Towards Monosemanticity](https://transformer-circuits.pub/2023/monosemantic-features/) — Cunningham et al., 2023
-- Johnson-Lindenstrauss lemma — theoretical basis for near-orthogonal packing in high dimensions
 
 ## Citation
 
