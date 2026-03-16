@@ -1,0 +1,250 @@
+{
+  "experiment1_bigrams": [
+    {"w1": "washing", "w2": "machine", "category": "compound_noun", "pmi_tier": "very_high"},
+    {"w1": "solar", "w2": "panel", "category": "compound_noun", "pmi_tier": "very_high"},
+    {"w1": "vending", "w2": "machine", "category": "compound_noun", "pmi_tier": "very_high"},
+    {"w1": "ceiling", "w2": "fan", "category": "compound_noun", "pmi_tier": "high"},
+    {"w1": "conveyor", "w2": "belt", "category": "compound_noun", "pmi_tier": "very_high"},
+    {"w1": "swimming", "w2": "pool", "category": "compound_noun", "pmi_tier": "very_high"},
+    {"w1": "parking", "w2": "lot", "category": "compound_noun", "pmi_tier": "very_high"},
+    {"w1": "steering", "w2": "wheel", "category": "compound_noun", "pmi_tier": "very_high"},
+    {"w1": "frying", "w2": "pan", "category": "compound_noun", "pmi_tier": "very_high"},
+    {"w1": "cutting", "w2": "board", "category": "compound_noun", "pmi_tier": "high"},
+    {"w1": "sleeping", "w2": "bag", "category": "compound_noun", "pmi_tier": "very_high"},
+    {"w1": "rocking", "w2": "chair", "category": "compound_noun", "pmi_tier": "very_high"},
+    {"w1": "ironing", "w2": "board", "category": "compound_noun", "pmi_tier": "very_high"},
+    {"w1": "New", "w2": "York", "category": "proper_noun", "pmi_tier": "very_high"},
+    {"w1": "Saudi", "w2": "Arabia", "category": "proper_noun", "pmi_tier": "very_high"},
+    {"w1": "Sri", "w2": "Lanka", "category": "proper_noun", "pmi_tier": "very_high"},
+    {"w1": "Puerto", "w2": "Rico", "category": "proper_noun", "pmi_tier": "very_high"},
+    {"w1": "Costa", "w2": "Rica", "category": "proper_noun", "pmi_tier": "very_high"},
+    {"w1": "Notre", "w2": "Dame", "category": "proper_noun", "pmi_tier": "very_high"},
+    {"w1": "Monte", "w2": "Carlo", "category": "proper_noun", "pmi_tier": "very_high"},
+    {"w1": "Las", "w2": "Vegas", "category": "proper_noun", "pmi_tier": "very_high"},
+    {"w1": "El", "w2": "Salvador", "category": "proper_noun", "pmi_tier": "high"},
+    {"w1": "machine", "w2": "learning", "category": "technical", "pmi_tier": "very_high"},
+    {"w1": "neural", "w2": "network", "category": "technical", "pmi_tier": "very_high"},
+    {"w1": "gradient", "w2": "descent", "category": "technical", "pmi_tier": "very_high"},
+    {"w1": "binary", "w2": "search", "category": "technical", "pmi_tier": "high"},
+    {"w1": "principal", "w2": "component", "category": "technical", "pmi_tier": "high"},
+    {"w1": "Bayesian", "w2": "inference", "category": "technical", "pmi_tier": "high"},
+    {"w1": "stochastic", "w2": "gradient", "category": "technical", "pmi_tier": "high"},
+    {"w1": "quantum", "w2": "computing", "category": "technical", "pmi_tier": "high"},
+    {"w1": "crystal", "w2": "clear", "category": "collocation", "pmi_tier": "very_high"},
+    {"w1": "pitch", "w2": "black", "category": "collocation", "pmi_tier": "high"},
+    {"w1": "fast", "w2": "food", "category": "collocation", "pmi_tier": "high"},
+    {"w1": "common", "w2": "sense", "category": "collocation", "pmi_tier": "high"},
+    {"w1": "global", "w2": "warming", "category": "collocation", "pmi_tier": "high"},
+    {"w1": "social", "w2": "media", "category": "collocation", "pmi_tier": "high"},
+    {"w1": "stock", "w2": "market", "category": "collocation", "pmi_tier": "high"},
+    {"w1": "real", "w2": "estate", "category": "collocation", "pmi_tier": "high"},
+    {"w1": "green", "w2": "tea", "category": "ambiguous", "pmi_tier": "medium"},
+    {"w1": "dark", "w2": "chocolate", "category": "ambiguous", "pmi_tier": "medium"},
+    {"w1": "running", "w2": "shoes", "category": "ambiguous", "pmi_tier": "medium"},
+    {"w1": "cold", "w2": "weather", "category": "ambiguous", "pmi_tier": "medium"},
+    {"w1": "high", "w2": "school", "category": "ambiguous", "pmi_tier": "medium"},
+    {"w1": "long", "w2": "term", "category": "ambiguous", "pmi_tier": "medium"},
+    {"w1": "big", "w2": "deal", "category": "ambiguous", "pmi_tier": "medium"},
+    {"w1": "open", "w2": "source", "category": "ambiguous", "pmi_tier": "medium"}
+  ],
+  "experiment2_minority_class": [
+    {
+      "w1": "washing", "majority": "machine", "category": "compound_noun",
+      "neutral": "I was thinking about the",
+      "minorities": [
+        {"w2": "powder", "context": "She added more"},
+        {"w2": "line", "context": "The clothes were drying on the"}
+      ]
+    },
+    {
+      "w1": "parking", "majority": "lot", "category": "compound_noun",
+      "neutral": "We need to find",
+      "minorities": [
+        {"w2": "meter", "context": "He put coins in the"},
+        {"w2": "brake", "context": "Make sure to engage the"}
+      ]
+    },
+    {
+      "w1": "cutting", "majority": "board", "category": "compound_noun",
+      "neutral": "She picked up the",
+      "minorities": [
+        {"w2": "edge", "context": "Their technology was at the"},
+        {"w2": "room", "context": "The film editor worked in the"}
+      ]
+    },
+    {
+      "w1": "sleeping", "majority": "bag", "category": "compound_noun",
+      "neutral": "She needed a",
+      "minorities": [
+        {"w2": "pill", "context": "The doctor prescribed a"},
+        {"w2": "beauty", "context": "The fairy tale was about"}
+      ]
+    },
+    {
+      "w1": "swimming", "majority": "pool", "category": "compound_noun",
+      "neutral": "They went to the",
+      "minorities": [
+        {"w2": "trunks", "context": "He packed his"},
+        {"w2": "lesson", "context": "The child had a"}
+      ]
+    },
+    {
+      "w1": "steering", "majority": "wheel", "category": "compound_noun",
+      "neutral": "He grabbed the",
+      "minorities": [
+        {"w2": "committee", "context": "The project was overseen by a"},
+        {"w2": "column", "context": "The mechanic replaced the broken"}
+      ]
+    },
+    {
+      "w1": "rocking", "majority": "chair", "category": "compound_noun",
+      "neutral": "Grandma sat in the",
+      "minorities": [
+        {"w2": "horse", "context": "The child played on the"},
+        {"w2": "boat", "context": "The waves kept"}
+      ]
+    },
+    {
+      "w1": "frying", "majority": "pan", "category": "compound_noun",
+      "neutral": "He reached for the",
+      "minorities": [
+        {"w2": "oil", "context": "She heated up the"}
+      ]
+    },
+    {
+      "w1": "solar", "majority": "panel", "category": "compound_noun",
+      "neutral": "The article was about",
+      "minorities": [
+        {"w2": "system", "context": "The planets orbit within our"},
+        {"w2": "eclipse", "context": "Everyone gathered to watch the"}
+      ]
+    },
+    {
+      "w1": "machine", "majority": "learning", "category": "technical",
+      "neutral": "The research focused on",
+      "minorities": [
+        {"w2": "gun", "context": "The soldier fired the"},
+        {"w2": "code", "context": "The compiler generates"}
+      ]
+    },
+    {
+      "w1": "neural", "majority": "network", "category": "technical",
+      "neutral": "The paper discussed",
+      "minorities": [
+        {"w2": "pathway", "context": "The signal traveled along the"},
+        {"w2": "plasticity", "context": "The brain exhibits"}
+      ]
+    },
+    {
+      "w1": "binary", "majority": "search", "category": "technical",
+      "neutral": "The algorithm used a",
+      "minorities": [
+        {"w2": "tree", "context": "The data structure used was a balanced"},
+        {"w2": "code", "context": "The message was encoded in"}
+      ]
+    },
+    {
+      "w1": "gradient", "majority": "descent", "category": "technical",
+      "neutral": "The optimization used",
+      "minorities": [
+        {"w2": "boosting", "context": "XGBoost implements"},
+        {"w2": "vanishing", "context": "Deep networks suffer from the"}
+      ]
+    },
+    {
+      "w1": "crystal", "majority": "clear", "category": "collocation",
+      "neutral": "It was",
+      "minorities": [
+        {"w2": "ball", "context": "The fortune teller gazed into her"},
+        {"w2": "meth", "context": "The show Breaking Bad featured"}
+      ]
+    },
+    {
+      "w1": "stock", "majority": "market", "category": "collocation",
+      "neutral": "He checked the",
+      "minorities": [
+        {"w2": "photo", "context": "The website used a generic"},
+        {"w2": "option", "context": "The employee received a"}
+      ]
+    },
+    {
+      "w1": "social", "majority": "media", "category": "collocation",
+      "neutral": "The topic was about",
+      "minorities": [
+        {"w2": "security", "context": "She applied for her"},
+        {"w2": "worker", "context": "The family was assigned a"}
+      ]
+    },
+    {
+      "w1": "real", "majority": "estate", "category": "collocation",
+      "neutral": "She worked in",
+      "minorities": [
+        {"w2": "time", "context": "The system processes data in"},
+        {"w2": "analysis", "context": "The math course covered"}
+      ]
+    },
+    {
+      "w1": "fast", "majority": "food", "category": "collocation",
+      "neutral": "That was really",
+      "minorities": [
+        {"w2": "forward", "context": "She pressed"},
+        {"w2": "lane", "context": "He drove in the"}
+      ]
+    },
+    {
+      "w1": "common", "majority": "sense", "category": "collocation",
+      "neutral": "It was just",
+      "minorities": [
+        {"w2": "ground", "context": "The negotiators tried to find"},
+        {"w2": "law", "context": "The legal system is based on"}
+      ]
+    },
+    {
+      "w1": "New", "majority": "York", "category": "proper_noun",
+      "neutral": "They moved to",
+      "minorities": [
+        {"w2": "Zealand", "context": "The flight to Auckland landed in"},
+        {"w2": "Orleans", "context": "Jazz music originated in"}
+      ]
+    },
+    {
+      "w1": "El", "majority": "Salvador", "category": "proper_noun",
+      "neutral": "They traveled to",
+      "minorities": [
+        {"w2": "Niño", "context": "The weather pattern known as"},
+        {"w2": "Paso", "context": "The border city of"}
+      ]
+    },
+    {
+      "w1": "Monte", "majority": "Carlo", "category": "proper_noun",
+      "neutral": "The method was called",
+      "minorities": [
+        {"w2": "Cristo", "context": "The novel The Count of"}
+      ]
+    },
+    {
+      "w1": "high", "majority": "school", "category": "ambiguous",
+      "neutral": "It was a",
+      "minorities": [
+        {"w2": "pressure", "context": "The weather system brought"},
+        {"w2": "frequency", "context": "The signal operated at"}
+      ]
+    },
+    {
+      "w1": "open", "majority": "source", "category": "ambiguous",
+      "neutral": "The project was",
+      "minorities": [
+        {"w2": "door", "context": "Please hold the"},
+        {"w2": "minded", "context": "She was very"}
+      ]
+    },
+    {
+      "w1": "long", "majority": "term", "category": "ambiguous",
+      "neutral": "It was a",
+      "minorities": [
+        {"w2": "distance", "context": "They were in a"},
+        {"w2": "shot", "context": "It was a"}
+      ]
+    }
+  ]
+}
